@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AangSoftware — Software That Grows Business</title>
+  <meta name="description" content="AangSoftware is a professional software development company delivering AI solutions, CRM, ERP, mobile apps, web development, cloud and automation for growing businesses." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Page blur overlay (behind mega menu, above page content) -->
+  <div class="as-overlay" id="asOverlay" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header class="as-header" id="asHeader">
+    <div class="as-container">
+      <nav class="as-nav" aria-label="Primary navigation">
+
+        <!-- Logo -->
+        <a class="as-brand" href="#" aria-label="AangSoftware home">
+          <img src="assets/img/logo.png" alt="AangSoftware logo" class="as-brand__img" />
+          <span class="as-brand__text">
+            <span class="as-brand__name">Aang<em>Software</em></span>
+            <span class="as-brand__tag">Software That Grows Business</span>
+          </span>
+        </a>
+
+        <!-- Desktop menu -->
+        <ul class="as-menu" role="menubar">
+          <li class="as-menu__item" data-mega="services" role="none">
+            <button class="as-menu__link" role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="mega-services">
+              Services <i class="bi bi-chevron-down as-menu__chev" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li class="as-menu__item" data-mega="solutions" role="none">
+            <button class="as-menu__link" role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="mega-solutions">
+              Solutions <i class="bi bi-chevron-down as-menu__chev" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li class="as-menu__item" data-mega="industries" role="none">
+            <button class="as-menu__link" role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="mega-industries">
+              Industries <i class="bi bi-chevron-down as-menu__chev" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li class="as-menu__item" role="none">
+            <a class="as-menu__link" href="#portfolio" role="menuitem">Portfolio</a>
+          </li>
+          <li class="as-menu__item" role="none">
+            <a class="as-menu__link" href="#about" role="menuitem">About</a>
+          </li>
+          <li class="as-menu__item" role="none">
+            <a class="as-menu__link" href="#blog" role="menuitem">Blog</a>
+          </li>
+          <li class="as-menu__item" role="none">
+            <a class="as-menu__link" href="#contact" role="menuitem">Contact</a>
+          </li>
+        </ul>
+
+        <!-- CTA -->
+        <div class="as-actions">
+          <a href="#quote" class="as-btn as-btn--cta">
+            Get Free Quote <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </a>
+          <button class="as-burger" type="button" data-bs-toggle="offcanvas" data-bs-target="#asMobileNav" aria-controls="asMobileNav" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- ============================================================
+         MEGA MENU: SERVICES
+    ============================================================ -->
+    <div class="as-mega" id="mega-services" data-mega-panel="services" role="menu" aria-label="Services menu">
+      <div class="as-mega__card">
+        <div class="as-mega__col as-mega__col--nav">
+          <p class="as-mega__label">What we build</p>
+          <button class="as-mega__cat is-active" data-pane="services-web" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-globe2"></i></span>
+            <span>
+              <strong>Web Development</strong>
+              <small>Websites &amp; web platforms</small>
+            </span>
+          </button>
+          <button class="as-mega__cat" data-pane="services-mobile" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-phone"></i></span>
+            <span>
+              <strong>Mobile Apps</strong>
+              <small>iOS &amp; Android products</small>
+            </span>
+          </button>
+          <button class="as-mega__cat" data-pane="services-ai" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-cpu"></i></span>
+            <span>
+              <strong>AI Solutions</strong>
+              <small>Intelligent automation</small>
+            </span>
+          </button>
+          <button class="as-mega__cat" data-pane="services-cloud" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-cloud-arrow-up"></i></span>
+            <span>
+              <strong>Cloud &amp; DevOps</strong>
+              <small>Scalable infrastructure</small>
+            </span>
+          </button>
+        </div>
+
+        <!-- Panes -->
+        <div class="as-mega__panes">
+          <div class="as-mega__pane is-active" data-pane-id="services-web">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>Web Development</h3>
+              <p>High-performance websites and web applications engineered for speed, SEO and conversion — built on modern frameworks your team can grow with.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> Corporate websites &amp; landing pages</li>
+                <li><i class="bi bi-check-circle-fill"></i> SaaS platforms &amp; customer portals</li>
+                <li><i class="bi bi-check-circle-fill"></i> E-commerce &amp; booking systems</li>
+                <li><i class="bi bi-check-circle-fill"></i> API design &amp; integrations</li>
+              </ul>
+              <a href="#services-web" class="as-btn as-btn--ghost">Explore Web Development <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="Browser dashboard illustration" class="as-art">
+                <rect x="20" y="24" width="260" height="192" rx="16" fill="#F4F7FE"/>
+                <rect x="20" y="24" width="260" height="36" rx="16" fill="#1B41A7"/>
+                <circle cx="42" cy="42" r="5" fill="#F5821F"/>
+                <circle cx="60" cy="42" r="5" fill="#FFFFFF" opacity=".55"/>
+                <circle cx="78" cy="42" r="5" fill="#FFFFFF" opacity=".3"/>
+                <rect x="40" y="80" width="104" height="10" rx="5" fill="#1B41A7" opacity=".85"/>
+                <rect x="40" y="100" width="150" height="8" rx="4" fill="#9DB0DE"/>
+                <rect x="40" y="116" width="128" height="8" rx="4" fill="#C8D3EE"/>
+                <rect x="40" y="142" width="82" height="26" rx="13" fill="#F5821F"/>
+                <rect x="208" y="80" width="52" height="88" rx="10" fill="#FFFFFF" stroke="#DCE4F5"/>
+                <rect x="218" y="128" width="8" height="28" rx="3" fill="#1B41A7"/>
+                <rect x="230" y="112" width="8" height="44" rx="3" fill="#F5821F"/>
+                <rect x="242" y="96" width="8" height="60" rx="3" fill="#1B41A7"/>
+                <path d="M40 196 L110 186 L180 190 L260 178" stroke="#1B41A7" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <circle cx="260" cy="178" r="5" fill="#F5821F"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="as-mega__pane" data-pane-id="services-mobile">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>Mobile Apps</h3>
+              <p>Native-quality iOS and Android applications with polished UX, offline support and analytics — from MVP to app-store scale.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> iOS &amp; Android development</li>
+                <li><i class="bi bi-check-circle-fill"></i> Cross-platform with Flutter &amp; React Native</li>
+                <li><i class="bi bi-check-circle-fill"></i> Push notifications &amp; in-app payments</li>
+                <li><i class="bi bi-check-circle-fill"></i> App store launch &amp; maintenance</li>
+              </ul>
+              <a href="#services-mobile" class="as-btn as-btn--ghost">Explore Mobile Apps <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="Mobile app illustration" class="as-art">
+                <rect x="105" y="16" width="90" height="208" rx="20" fill="#1B41A7"/>
+                <rect x="113" y="30" width="74" height="180" rx="12" fill="#F4F7FE"/>
+                <rect x="125" y="46" width="50" height="8" rx="4" fill="#1B41A7"/>
+                <rect x="125" y="62" width="34" height="6" rx="3" fill="#9DB0DE"/>
+                <rect x="125" y="82" width="50" height="36" rx="8" fill="#FFFFFF" stroke="#DCE4F5"/>
+                <rect x="131" y="104" width="6" height="8" rx="2" fill="#1B41A7"/>
+                <rect x="141" y="96" width="6" height="16" rx="2" fill="#F5821F"/>
+                <rect x="151" y="90" width="6" height="22" rx="2" fill="#1B41A7"/>
+                <rect x="125" y="130" width="50" height="10" rx="5" fill="#C8D3EE"/>
+                <rect x="125" y="148" width="38" height="10" rx="5" fill="#C8D3EE"/>
+                <rect x="125" y="172" width="50" height="22" rx="11" fill="#F5821F"/>
+                <circle cx="228" cy="60" r="16" fill="#F5821F" opacity=".18"/>
+                <circle cx="228" cy="60" r="8" fill="#F5821F"/>
+                <circle cx="70" cy="180" r="20" fill="#1B41A7" opacity=".12"/>
+                <circle cx="70" cy="180" r="9" fill="#1B41A7"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="as-mega__pane" data-pane-id="services-ai">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>AI Solutions</h3>
+              <p>Practical AI that pays for itself — chat assistants, document intelligence and predictive models embedded directly in your workflows.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> AI chatbots &amp; virtual assistants</li>
+                <li><i class="bi bi-check-circle-fill"></i> Document &amp; data extraction</li>
+                <li><i class="bi bi-check-circle-fill"></i> Predictive analytics &amp; forecasting</li>
+                <li><i class="bi bi-check-circle-fill"></i> Workflow &amp; process automation</li>
+              </ul>
+              <a href="#services-ai" class="as-btn as-btn--ghost">Explore AI Solutions <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="AI network illustration" class="as-art">
+                <circle cx="150" cy="120" r="46" fill="#1B41A7"/>
+                <circle cx="150" cy="120" r="30" fill="#F4F7FE"/>
+                <path d="M138 120 h24 M150 108 v24" stroke="#F5821F" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="60" cy="60" r="12" fill="#F5821F"/>
+                <circle cx="240" cy="60" r="12" fill="#C8D3EE"/>
+                <circle cx="60" cy="185" r="12" fill="#C8D3EE"/>
+                <circle cx="240" cy="185" r="12" fill="#F5821F"/>
+                <path d="M70 68 L112 96 M230 68 L188 96 M70 178 L112 146 M230 178 L188 146" stroke="#9DB0DE" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="150" cy="34" r="9" fill="#1B41A7"/>
+                <path d="M150 44 v30" stroke="#9DB0DE" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="150" cy="208" r="9" fill="#1B41A7"/>
+                <path d="M150 196 v-30" stroke="#9DB0DE" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="as-mega__pane" data-pane-id="services-cloud">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>Cloud &amp; DevOps</h3>
+              <p>Reliable, secure cloud foundations with automated pipelines — so your product ships faster and scales without surprises.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> Cloud migration &amp; architecture</li>
+                <li><i class="bi bi-check-circle-fill"></i> CI/CD pipelines &amp; automation</li>
+                <li><i class="bi bi-check-circle-fill"></i> Monitoring, security &amp; backups</li>
+                <li><i class="bi bi-check-circle-fill"></i> Cost optimization &amp; scaling</li>
+              </ul>
+              <a href="#services-cloud" class="as-btn as-btn--ghost">Explore Cloud &amp; DevOps <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="Cloud infrastructure illustration" class="as-art">
+                <path d="M92 128a38 38 0 0 1 74-12 30 30 0 0 1 44 26 28 28 0 0 1-28 28H108a34 34 0 0 1-16-42z" fill="#1B41A7"/>
+                <path d="M150 150 v46 M126 160 v30 M174 160 v30" stroke="#9DB0DE" stroke-width="4" stroke-linecap="round"/>
+                <rect x="138" y="196" width="24" height="24" rx="6" fill="#F5821F"/>
+                <rect x="114" y="192" width="16" height="16" rx="4" fill="#C8D3EE"/>
+                <rect x="170" y="192" width="16" height="16" rx="4" fill="#C8D3EE"/>
+                <circle cx="216" cy="72" r="10" fill="#F5821F" opacity=".8"/>
+                <circle cx="86" cy="64" r="7" fill="#C8D3EE"/>
+                <path d="M132 112 l10 12 18 -22" stroke="#F5821F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         MEGA MENU: SOLUTIONS
+    ============================================================ -->
+    <div class="as-mega" id="mega-solutions" data-mega-panel="solutions" role="menu" aria-label="Solutions menu">
+      <div class="as-mega__card">
+        <div class="as-mega__col as-mega__col--nav">
+          <p class="as-mega__label">Business solutions</p>
+          <button class="as-mega__cat is-active" data-pane="solutions-crm" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-people"></i></span>
+            <span>
+              <strong>CRM Systems</strong>
+              <small>Sales &amp; customer growth</small>
+            </span>
+          </button>
+          <button class="as-mega__cat" data-pane="solutions-erp" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-diagram-3"></i></span>
+            <span>
+              <strong>ERP Platforms</strong>
+              <small>Operations in one place</small>
+            </span>
+          </button>
+          <button class="as-mega__cat" data-pane="solutions-automation" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-lightning-charge"></i></span>
+            <span>
+              <strong>Automation</strong>
+              <small>Eliminate manual work</small>
+            </span>
+          </button>
+        </div>
+
+        <div class="as-mega__panes">
+          <div class="as-mega__pane is-active" data-pane-id="solutions-crm">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>CRM Systems</h3>
+              <p>Custom CRM platforms that give your sales team a single view of every lead, deal and customer — tailored to how your business actually sells.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> Lead &amp; pipeline management</li>
+                <li><i class="bi bi-check-circle-fill"></i> Sales reporting &amp; dashboards</li>
+                <li><i class="bi bi-check-circle-fill"></i> Email, WhatsApp &amp; call integration</li>
+                <li><i class="bi bi-check-circle-fill"></i> Customer support ticketing</li>
+              </ul>
+              <a href="#solutions-crm" class="as-btn as-btn--ghost">Explore CRM Systems <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="CRM dashboard illustration" class="as-art">
+                <rect x="24" y="32" width="252" height="176" rx="16" fill="#F4F7FE"/>
+                <rect x="40" y="52" width="70" height="70" rx="12" fill="#1B41A7"/>
+                <circle cx="75" cy="78" r="12" fill="#F4F7FE"/>
+                <path d="M55 112 a20 14 0 0 1 40 0" fill="#F4F7FE"/>
+                <rect x="122" y="52" width="138" height="14" rx="7" fill="#1B41A7" opacity=".85"/>
+                <rect x="122" y="76" width="106" height="10" rx="5" fill="#9DB0DE"/>
+                <rect x="122" y="94" width="120" height="10" rx="5" fill="#C8D3EE"/>
+                <rect x="40" y="140" width="220" height="12" rx="6" fill="#DCE4F5"/>
+                <rect x="40" y="140" width="150" height="12" rx="6" fill="#F5821F"/>
+                <rect x="40" y="168" width="220" height="12" rx="6" fill="#DCE4F5"/>
+                <rect x="40" y="168" width="96" height="12" rx="6" fill="#1B41A7"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="as-mega__pane" data-pane-id="solutions-erp">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>ERP Platforms</h3>
+              <p>Bring inventory, finance, HR and operations into one connected system — with role-based access and reports leadership can trust.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> Inventory &amp; supply chain</li>
+                <li><i class="bi bi-check-circle-fill"></i> Accounting &amp; invoicing</li>
+                <li><i class="bi bi-check-circle-fill"></i> HR, payroll &amp; attendance</li>
+                <li><i class="bi bi-check-circle-fill"></i> Executive analytics &amp; reports</li>
+              </ul>
+              <a href="#solutions-erp" class="as-btn as-btn--ghost">Explore ERP Platforms <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="ERP modules illustration" class="as-art">
+                <rect x="118" y="24" width="64" height="48" rx="10" fill="#1B41A7"/>
+                <rect x="40" y="150" width="64" height="48" rx="10" fill="#F4F7FE" stroke="#DCE4F5"/>
+                <rect x="118" y="150" width="64" height="48" rx="10" fill="#F5821F"/>
+                <rect x="196" y="150" width="64" height="48" rx="10" fill="#F4F7FE" stroke="#DCE4F5"/>
+                <path d="M150 72 v40 M150 112 H72 v38 M150 112 v38 M150 112 h78 v38" stroke="#9DB0DE" stroke-width="3" fill="none"/>
+                <circle cx="150" cy="112" r="6" fill="#F5821F"/>
+                <rect x="132" y="40" width="36" height="6" rx="3" fill="#F4F7FE"/>
+                <rect x="132" y="54" width="24" height="6" rx="3" fill="#9DB0DE"/>
+                <rect x="54" y="166" width="36" height="6" rx="3" fill="#1B41A7"/>
+                <rect x="54" y="180" width="24" height="6" rx="3" fill="#C8D3EE"/>
+                <rect x="132" y="166" width="36" height="6" rx="3" fill="#FFFFFF"/>
+                <rect x="132" y="180" width="24" height="6" rx="3" fill="#FFE0C2"/>
+                <rect x="210" y="166" width="36" height="6" rx="3" fill="#1B41A7"/>
+                <rect x="210" y="180" width="24" height="6" rx="3" fill="#C8D3EE"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="as-mega__pane" data-pane-id="solutions-automation">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>Business Automation</h3>
+              <p>Connect your tools and remove repetitive work — automated approvals, notifications, data syncing and reporting that run around the clock.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> Workflow &amp; approval automation</li>
+                <li><i class="bi bi-check-circle-fill"></i> Third-party API integrations</li>
+                <li><i class="bi bi-check-circle-fill"></i> Automated reports &amp; alerts</li>
+                <li><i class="bi bi-check-circle-fill"></i> Data migration &amp; syncing</li>
+              </ul>
+              <a href="#solutions-automation" class="as-btn as-btn--ghost">Explore Automation <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="Automation flow illustration" class="as-art">
+                <circle cx="150" cy="120" r="52" fill="none" stroke="#DCE4F5" stroke-width="10"/>
+                <path d="M150 68 a52 52 0 0 1 45 78" fill="none" stroke="#1B41A7" stroke-width="10" stroke-linecap="round"/>
+                <path d="M150 172 a52 52 0 0 1 -45 -78" fill="none" stroke="#F5821F" stroke-width="10" stroke-linecap="round"/>
+                <circle cx="150" cy="120" r="24" fill="#1B41A7"/>
+                <path d="M144 120 l5 6 9 -12" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="150" cy="68" r="8" fill="#F5821F"/>
+                <circle cx="150" cy="172" r="8" fill="#1B41A7"/>
+                <circle cx="58" cy="60" r="6" fill="#C8D3EE"/>
+                <circle cx="242" cy="180" r="6" fill="#C8D3EE"/>
+                <circle cx="244" cy="56" r="9" fill="#F5821F" opacity=".25"/>
+                <circle cx="56" cy="184" r="9" fill="#1B41A7" opacity=".15"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         MEGA MENU: INDUSTRIES
+    ============================================================ -->
+    <div class="as-mega" id="mega-industries" data-mega-panel="industries" role="menu" aria-label="Industries menu">
+      <div class="as-mega__card">
+        <div class="as-mega__col as-mega__col--nav">
+          <p class="as-mega__label">Who we serve</p>
+          <button class="as-mega__cat is-active" data-pane="industries-retail" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-shop"></i></span>
+            <span>
+              <strong>Retail &amp; E-commerce</strong>
+              <small>Sell more, everywhere</small>
+            </span>
+          </button>
+          <button class="as-mega__cat" data-pane="industries-health" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-heart-pulse"></i></span>
+            <span>
+              <strong>Healthcare</strong>
+              <small>Care with technology</small>
+            </span>
+          </button>
+          <button class="as-mega__cat" data-pane="industries-finance" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-bank"></i></span>
+            <span>
+              <strong>Finance</strong>
+              <small>Secure &amp; compliant</small>
+            </span>
+          </button>
+          <button class="as-mega__cat" data-pane="industries-education" role="menuitem">
+            <span class="as-mega__cat-icon"><i class="bi bi-mortarboard"></i></span>
+            <span>
+              <strong>Education</strong>
+              <small>Learning platforms</small>
+            </span>
+          </button>
+        </div>
+
+        <div class="as-mega__panes">
+          <div class="as-mega__pane is-active" data-pane-id="industries-retail">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>Retail &amp; E-commerce</h3>
+              <p>Storefronts, inventory and order management built for modern retail — online, in-store and everywhere in between.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> E-commerce stores &amp; marketplaces</li>
+                <li><i class="bi bi-check-circle-fill"></i> POS &amp; inventory systems</li>
+                <li><i class="bi bi-check-circle-fill"></i> Order &amp; delivery tracking</li>
+                <li><i class="bi bi-check-circle-fill"></i> Loyalty &amp; customer analytics</li>
+              </ul>
+              <a href="#industries-retail" class="as-btn as-btn--ghost">Explore Retail Solutions <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="Retail storefront illustration" class="as-art">
+                <rect x="60" y="96" width="180" height="112" rx="10" fill="#F4F7FE"/>
+                <path d="M52 96 L70 48 h160 l18 48 z" fill="#1B41A7"/>
+                <path d="M52 96 h44 v-10 a22 10 0 0 1 -44 0z M96 96 h44 v-10 a22 10 0 0 1 -44 0z M140 96 h44 v-10 a22 10 0 0 1 -44 0z M184 96 h44 v-10 a22 10 0 0 1 -44 0z" fill="#F5821F" opacity=".9"/>
+                <rect x="80" y="128" width="56" height="80" rx="6" fill="#1B41A7"/>
+                <rect x="100" y="164" width="10" height="4" rx="2" fill="#F5821F"/>
+                <rect x="152" y="128" width="68" height="48" rx="8" fill="#FFFFFF" stroke="#DCE4F5"/>
+                <rect x="160" y="138" width="30" height="6" rx="3" fill="#1B41A7"/>
+                <rect x="160" y="150" width="44" height="5" rx="2.5" fill="#C8D3EE"/>
+                <rect x="160" y="160" width="24" height="8" rx="4" fill="#F5821F"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="as-mega__pane" data-pane-id="industries-health">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>Healthcare</h3>
+              <p>Patient-first digital tools — appointment systems, clinic management and secure records that respect privacy and compliance.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> Clinic &amp; hospital management</li>
+                <li><i class="bi bi-check-circle-fill"></i> Appointment booking &amp; reminders</li>
+                <li><i class="bi bi-check-circle-fill"></i> Electronic health records</li>
+                <li><i class="bi bi-check-circle-fill"></i> Telemedicine platforms</li>
+              </ul>
+              <a href="#industries-health" class="as-btn as-btn--ghost">Explore Healthcare <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="Healthcare illustration" class="as-art">
+                <rect x="70" y="48" width="160" height="144" rx="16" fill="#F4F7FE"/>
+                <rect x="126" y="24" width="48" height="48" rx="12" fill="#1B41A7"/>
+                <path d="M144 48 h12 M150 42 v12" stroke="#F5821F" stroke-width="5" stroke-linecap="round"/>
+                <path d="M90 140 h30 l12 -28 14 48 12 -32 8 12 h44" stroke="#1B41A7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="210" cy="140" r="5" fill="#F5821F"/>
+                <rect x="90" y="164" width="120" height="8" rx="4" fill="#C8D3EE"/>
+                <rect x="90" y="164" width="76" height="8" rx="4" fill="#F5821F"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="as-mega__pane" data-pane-id="industries-finance">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>Finance</h3>
+              <p>Secure fintech and back-office software — payments, lending workflows and reporting built with compliance from day one.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> Payment &amp; billing systems</li>
+                <li><i class="bi bi-check-circle-fill"></i> Loan &amp; lending management</li>
+                <li><i class="bi bi-check-circle-fill"></i> Financial dashboards &amp; reporting</li>
+                <li><i class="bi bi-check-circle-fill"></i> Audit trails &amp; role-based security</li>
+              </ul>
+              <a href="#industries-finance" class="as-btn as-btn--ghost">Explore Finance <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="Finance illustration" class="as-art">
+                <rect x="56" y="120" width="188" height="88" rx="14" fill="#1B41A7"/>
+                <rect x="56" y="142" width="188" height="18" fill="#F5821F"/>
+                <rect x="72" y="176" width="60" height="10" rx="5" fill="#F4F7FE"/>
+                <rect x="72" y="192" width="40" height="8" rx="4" fill="#9DB0DE"/>
+                <circle cx="216" cy="186" r="14" fill="#F4F7FE"/>
+                <path d="M210 186 l4 5 8 -10" stroke="#1B41A7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M76 96 L120 64 L160 84 L224 36" stroke="#1B41A7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M204 36 h20 v20" stroke="#F5821F" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="as-mega__pane" data-pane-id="industries-education">
+            <div class="as-mega__col as-mega__col--content">
+              <h3>Education</h3>
+              <p>Learning platforms and school management systems that make teaching easier and learning measurable.</p>
+              <ul class="as-mega__list">
+                <li><i class="bi bi-check-circle-fill"></i> Learning management systems</li>
+                <li><i class="bi bi-check-circle-fill"></i> School &amp; institute administration</li>
+                <li><i class="bi bi-check-circle-fill"></i> Online exams &amp; assessments</li>
+                <li><i class="bi bi-check-circle-fill"></i> Student &amp; parent portals</li>
+              </ul>
+              <a href="#industries-education" class="as-btn as-btn--ghost">Explore Education <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="as-mega__col as-mega__col--art">
+              <svg viewBox="0 0 300 240" role="img" aria-label="Education illustration" class="as-art">
+                <path d="M150 48 L250 92 L150 136 L50 92 z" fill="#1B41A7"/>
+                <path d="M100 116 v44 a50 22 0 0 0 100 0 v-44" fill="none" stroke="#9DB0DE" stroke-width="6"/>
+                <path d="M250 92 v52" stroke="#F5821F" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="250" cy="150" r="8" fill="#F5821F"/>
+                <rect x="120" y="180" width="60" height="10" rx="5" fill="#C8D3EE"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MOBILE OFFCANVAS NAV
+  ============================================================ -->
+  <div class="offcanvas offcanvas-end as-offcanvas" tabindex="-1" id="asMobileNav" aria-labelledby="asMobileNavLabel">
+    <div class="offcanvas-header as-offcanvas__header">
+      <a class="as-brand as-brand--sm" href="#" id="asMobileNavLabel">
+        <img src="assets/img/logo.png" alt="AangSoftware logo" class="as-brand__img" />
+        <span class="as-brand__name">Aang<em>Software</em></span>
+      </a>
+      <button type="button" class="as-offcanvas__close" data-bs-dismiss="offcanvas" aria-label="Close menu">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+    <div class="offcanvas-body as-offcanvas__body">
+      <div class="accordion as-accordion" id="asMobileAccordion">
+
+        <div class="accordion-item as-accordion__item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed as-accordion__btn" type="button" data-bs-toggle="collapse" data-bs-target="#mServices" aria-expanded="false" aria-controls="mServices">
+              Services
+            </button>
+          </h2>
+          <div id="mServices" class="accordion-collapse collapse" data-bs-parent="#asMobileAccordion">
+            <div class="accordion-body as-accordion__body">
+              <a href="#services-web"><i class="bi bi-globe2"></i> Web Development</a>
+              <a href="#services-mobile"><i class="bi bi-phone"></i> Mobile Apps</a>
+              <a href="#services-ai"><i class="bi bi-cpu"></i> AI Solutions</a>
+              <a href="#services-cloud"><i class="bi bi-cloud-arrow-up"></i> Cloud &amp; DevOps</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item as-accordion__item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed as-accordion__btn" type="button" data-bs-toggle="collapse" data-bs-target="#mSolutions" aria-expanded="false" aria-controls="mSolutions">
+              Solutions
+            </button>
+          </h2>
+          <div id="mSolutions" class="accordion-collapse collapse" data-bs-parent="#asMobileAccordion">
+            <div class="accordion-body as-accordion__body">
+              <a href="#solutions-crm"><i class="bi bi-people"></i> CRM Systems</a>
+              <a href="#solutions-erp"><i class="bi bi-diagram-3"></i> ERP Platforms</a>
+              <a href="#solutions-automation"><i class="bi bi-lightning-charge"></i> Automation</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item as-accordion__item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed as-accordion__btn" type="button" data-bs-toggle="collapse" data-bs-target="#mIndustries" aria-expanded="false" aria-controls="mIndustries">
+              Industries
+            </button>
+          </h2>
+          <div id="mIndustries" class="accordion-collapse collapse" data-bs-parent="#asMobileAccordion">
+            <div class="accordion-body as-accordion__body">
+              <a href="#industries-retail"><i class="bi bi-shop"></i> Retail &amp; E-commerce</a>
+              <a href="#industries-health"><i class="bi bi-heart-pulse"></i> Healthcare</a>
+              <a href="#industries-finance"><i class="bi bi-bank"></i> Finance</a>
+              <a href="#industries-education"><i class="bi bi-mortarboard"></i> Education</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="as-offcanvas__links" aria-label="Mobile secondary navigation">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="as-offcanvas__footer">
+        <a href="#quote" class="as-btn as-btn--cta w-100 justify-content-center">
+          Get Free Quote <i class="bi bi-arrow-right"></i>
+        </a>
+        <a href="#contact" class="as-btn as-btn--outline w-100 justify-content-center">
+          <i class="bi bi-telephone"></i> Contact Us
+        </a>
+        <div class="as-offcanvas__social">
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       DEMO PAGE CONTENT (to demonstrate sticky + scroll behavior)
+  ============================================================ -->
+  <main class="as-page" id="asPage">
+    <section class="as-hero">
+      <div class="as-container">
+        <span class="as-hero__badge"><i class="bi bi-stars"></i> Trusted software partner for growing businesses</span>
+        <h1 class="as-hero__title text-balance">Software that grows <span>your business</span></h1>
+        <p class="as-hero__sub text-pretty">AangSoftware designs and builds enterprise-grade web platforms, mobile apps, CRM, ERP and AI solutions — engineered for scale, built for results.</p>
+        <div class="as-hero__actions">
+          <a href="#quote" class="as-btn as-btn--cta as-btn--lg">Get Free Quote <i class="bi bi-arrow-right"></i></a>
+          <a href="#portfolio" class="as-btn as-btn--outline as-btn--lg">View Our Work</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="as-strip">
+      <div class="as-container">
+        <div class="as-strip__grid">
+          <div class="as-strip__item">
+            <strong>120+</strong>
+            <span>Projects delivered</span>
+          </div>
+          <div class="as-strip__item">
+            <strong>40+</strong>
+            <span>Enterprise clients</span>
+          </div>
+          <div class="as-strip__item">
+            <strong>8+</strong>
+            <span>Years of experience</span>
+          </div>
+          <div class="as-strip__item">
+            <strong>98%</strong>
+            <span>Client retention</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
