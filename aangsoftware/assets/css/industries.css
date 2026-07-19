@@ -1,0 +1,147 @@
+:root {
+    --color-primary: #1B41A7;
+    --color-secondary: #F5821F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    color: #1a1a1a;
+    background: linear-gradient(135deg, #ffffff 0%, #f0f4ff 100%);
+    min-height: 100vh;
+}
+
+.as-navbar {
+    background: rgba(27, 65, 167, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.industries-section {
+    background-image: url('../img/industries-bg.png');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.industries-header {
+    margin-bottom: 3rem;
+}
+
+.badge-pill {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.industries-header h1 {
+    background: linear-gradient(135deg, #1B41A7 0%, #0d2557 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -1px;
+    line-height: 1.2;
+}
+
+.industries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.industry-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(27, 65, 167, 0.1);
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.industry-card:hover {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: #1B41A7;
+    box-shadow: 0 0 30px rgba(27, 65, 167, 0.25);
+    transform: translateY(-8px);
+}
+
+.industry-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    background: rgba(27, 65, 167, 0.1);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.industry-card:hover .industry-icon {
+    background: rgba(245, 130, 31, 0.15);
+    transform: rotate(6deg) scale(1.1);
+}
+
+.industry-card h4 {
+    color: #1B41A7;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.industry-card p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.cta-section {
+    background: linear-gradient(135deg, #1B41A7 0%, #0d2557 100%);
+    color: white;
+}
+
+.cta-section h2 {
+    font-weight: 700;
+}
+
+.cta-section .lead {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-primary {
+    background: #F5821F;
+    border: none;
+    padding: 0.75rem 2.5rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #ff9800;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(245, 130, 31, 0.3);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .industries-header h1 {
+        font-size: 2rem;
+    }
+
+    .industries-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+}

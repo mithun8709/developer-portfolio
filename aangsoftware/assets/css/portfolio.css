@@ -1,0 +1,266 @@
+:root {
+    --color-primary: #1B41A7;
+    --color-secondary: #F5821F;
+    --color-dark: #1a1a1a;
+    --color-light: #f8f9fa;
+    --color-border: rgba(27, 65, 167, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    color: #1a1a1a;
+    background: linear-gradient(135deg, #ffffff 0%, #f0f4ff 100%);
+    min-height: 100vh;
+}
+
+.as-navbar {
+    background: rgba(27, 65, 167, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.portfolio-section {
+    background-image: url('../img/portfolio-bg.png');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.portfolio-header {
+    margin-bottom: 3rem;
+}
+
+.badge-pill {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.portfolio-header h1 {
+    background: linear-gradient(135deg, #1B41A7 0%, #0d2557 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -1px;
+    line-height: 1.2;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(27, 65, 167, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: rgba(27, 65, 167, 0.2);
+    box-shadow: 0 20px 40px rgba(27, 65, 167, 0.15);
+    transform: translateY(-4px);
+}
+
+.featured-project {
+    overflow: hidden;
+}
+
+.project-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    height: 300px;
+    background: rgba(27, 65, 167, 0.05);
+}
+
+.project-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.featured-project:hover .project-image {
+    transform: scale(1.05);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.project-header h3 {
+    color: #1B41A7;
+    font-weight: 700;
+    font-size: 1.75rem;
+    margin: 0;
+}
+
+.industry-badge {
+    background: linear-gradient(135deg, #F5821F 0%, #ff9800 100%);
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.project-summary {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 1.5rem 0;
+}
+
+.achievements {
+    display: flex;
+    gap: 2rem;
+    margin: 2rem 0;
+    padding: 2rem 0;
+    border-top: 1px solid rgba(27, 65, 167, 0.1);
+    border-bottom: 1px solid rgba(27, 65, 167, 0.1);
+}
+
+.achievement-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.achievement-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1B41A7;
+}
+
+.achievement-label {
+    font-size: 0.875rem;
+    color: #999;
+}
+
+.cta-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #F5821F;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: 1.5rem;
+}
+
+.cta-link:hover {
+    color: #ff9800;
+    transform: translateX(4px);
+}
+
+.project-card {
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.project-preview {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-preview {
+    transform: scale(1.08);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    color: #1B41A7;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-text {
+    line-height: 1.5;
+}
+
+.achievements-mini {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.achievements-mini .badge {
+    background: rgba(27, 65, 167, 0.1);
+    color: #1B41A7;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.achievements-mini .badge:nth-child(2n) {
+    background: rgba(245, 130, 31, 0.1);
+    color: #F5821F;
+}
+
+.cta-section {
+    background: linear-gradient(135deg, #1B41A7 0%, #0d2557 100%);
+    color: white;
+}
+
+.cta-section h2 {
+    font-weight: 700;
+}
+
+.cta-section .lead {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-primary {
+    background: #F5821F;
+    border: none;
+    padding: 0.75rem 2.5rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #ff9800;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(245, 130, 31, 0.3);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .portfolio-header h1 {
+        font-size: 2rem;
+    }
+
+    .achievements {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .project-content {
+        padding: 1.5rem !important;
+    }
+
+    .featured-project {
+        margin-bottom: 2rem;
+    }
+}
